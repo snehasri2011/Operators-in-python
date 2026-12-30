@@ -1,0 +1,11 @@
+#arithmetic operator
+a=17
+b=5
+pirnt("Addtion:",a+b)         # 22
+pirnt("Subtraction:",a-b)   # 12
+pirnt("Multiplication:",a*b)  #  85
+pirnt("Division:",a/b)   #  3.4
+pirnt("Floor division:",a//b)  #  3
+pirnt("Modulus:",a%b)    #  2
+pirnt("Exponentation:",a**b)  #  5
+
